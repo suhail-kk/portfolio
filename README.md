@@ -39,4 +39,4 @@ Search and share metadata, canonical URL and Person/ProfilePage structured data 
 
 Firebase Hosting serves `build/`. Its configuration caches fingerprinted application bundles for a year, revalidates HTML, and caches other assets for a day. Unrecognized paths return a real 404. Local static servers do not apply these Firebase response headers.
 
-Changes are not published by `npm run build`. Deploy through the existing Firebase workflow after reviewing the build. Search rankings and real-user performance depend on the published site; local Lighthouse results are lab measurements.
+Changes are not published by `npm run build` or by pushing to `master`. Follow [the deployment guide](DEPLOYMENT.md) to authenticate, validate and publish to Firebase Hosting. Search rankings and real-user performance depend on the published site; local Lighthouse results are lab measurements.
