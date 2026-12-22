@@ -1,70 +1,42 @@
-# Getting Started with Create React App
+# Suhail KK — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+React portfolio for software engineering projects, professional experience and photography.
+Public URL: https://suhailkk.web.app/
 
-## Available Scripts
+## Development and validation
 
-In the project directory, you can run:
+```sh
+npm install
+npm start
+npm test -- --watchAll=false
+npm run build
+npm run check:build
+```
 
-### `npm start`
+The production build prerenders the portfolio into `build/index.html`. The browser hydrates that HTML to enable navigation, project expansion, the photo viewer and the contact form. Core content is readable before JavaScript loads. Development uses client rendering.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Content and images
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Projects: `src/constants/projects.js`
+- Photography and original dimensions: `src/constants/photography.js`
+- Biography and experience: `src/App.js`
+- Original photographs: `public/assets/images/photos/`
 
-### `npm test`
+After adding or replacing photographs or the portrait, install Pillow locally and regenerate the delivery images:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```sh
+python3 -m pip install Pillow
+python3 scripts/optimize-images.py
+```
 
-### `npm run build`
+This creates responsive WebP versions without changing originals. Gallery previews use 480px/960px versions; the full-size viewer uses 1600px versions. Photo dimensions preserve original compositions and reserve layout space.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Fonts are served locally from `public/assets/fonts/site/` with their OFL licenses. Font declarations are inlined during prerendering. The main portrait is preloaded; other photos load lazily. Community articles load when the reading section is nearby, with loading placeholders and an eight-second request timeout.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## SEO and hosting
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Search and share metadata, canonical URL and Person/ProfilePage structured data live in `public/index.html`. `public/robots.txt` points to `public/sitemap.xml`. Keep these URLs consistent if the public domain changes. The sharing image is `public/social-preview.jpg`.
 
-### `npm run eject`
+Firebase Hosting serves `build/`. Its configuration caches fingerprinted application bundles for a year, revalidates HTML, and caches other assets for a day. Unrecognized paths return a real 404. Local static servers do not apply these Firebase response headers.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Changes are not published by `npm run build`. Deploy through the existing Firebase workflow after reviewing the build. Search rankings and real-user performance depend on the published site; local Lighthouse results are lab measurements.

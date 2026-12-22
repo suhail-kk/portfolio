@@ -1,6 +1,28 @@
 export const Projects = [
   {
+    title: "WONDERKIT",
+    cover: {
+      lines: ["WONDER", "KIT."],
+      label: "The resource library",
+      caption: "Stay curious. Build better.",
+      motif: "library",
+      palette: 0,
+    },
+    languages: "Developer resources platform",
+    url: "https://www.wonderkit.shop/",
+    description:
+      "A curated resource platform for developers, bringing together system design guides, frontend patterns, career roadmaps, reusable templates, and interview preparation materials in a searchable library organized by topic.",
+    bgImage: "./assets/images/projects/wonderkit.jpg",
+  },
+  {
     title: "ALADDIN365",
+    cover: {
+      lines: ["COMMON", "THREADS."],
+      label: "The textile network",
+      caption: "An industry. Connected.",
+      motif: "network",
+      palette: 1,
+    },
     languages: "Next.js, Tailwind CSS, Node js, SQL",
     url: "https://aladdin365.com",
     description:
@@ -9,14 +31,28 @@ export const Projects = [
   },
   {
     title: "WHEELIYO",
+    cover: {
+      lines: ["NEXT", "GEAR."],
+      label: "The auto marketplace",
+      caption: "Good wheels. New journeys.",
+      motif: "car",
+      palette: 2,
+    },
     languages: "Next.js, Tailwind CSS, Node js, MongoDB",
-    url: "https://wheeliyo.com",
+    url: "https://www.wheeliyo.in/",
     description:
       "This app is a comprehensive platform designed to connect buyers and sellers of pre-owned vehicles, including cars listed through bank auctions. Advanced filters for users to search by make, model, year, price range, location, mileage, and more. Detailed car profiles with photos, vehicle history, specifications, and seller information. Notifications and reminders for upcoming auctions. Users can save car listings to a personalized 'Saved List' for quick access and comparison. Secure payment gateways for seamless online transactions. Premium plans offer additional benefits.",
     bgImage: "./assets/images/projects/wheeliyo.jpeg",
   },
   {
     title: "JOBSINC",
+    cover: {
+      lines: ["MAKE", "MOVES."],
+      label: "The career platform",
+      caption: "Your next chapter starts here.",
+      motif: "career",
+      palette: 3,
+    },
     languages: "Next.js, Tailwind CSS, Node js, MongoDB",
     url: "https://jobsinc.ae",
     description:
@@ -25,6 +61,13 @@ export const Projects = [
   },
   {
     title: "TEXCOMSWORLDWIDE",
+    cover: {
+      lines: ["WOVEN", "TOGETHER."],
+      label: "The machinery marketplace",
+      caption: "Built for the fabric of industry.",
+      motif: "textile",
+      palette: 0,
+    },
     languages: "Next.js, Tailwind CSS, REST API",
     url: "https://www.texcoms.com",
     description:
@@ -33,6 +76,13 @@ export const Projects = [
   },
   {
     title: "EVENTIVE",
+    cover: {
+      lines: ["MAKE IT", "AN EVENT."],
+      label: "The campus event platform",
+      caption: "Big moments. All in one place.",
+      motif: "ticket",
+      palette: 1,
+    },
     languages: "React js, Node js, MongoDB, Express js",
     url: "https://github.com/suhail-kk/eventive",
     description:
@@ -41,6 +91,13 @@ export const Projects = [
   },
   {
     title: "STUDENT MANAGEMENT APP",
+    cover: {
+      lines: ["CAMPUS,", "CONNECTED."],
+      label: "The student management app",
+      caption: "Less paperwork. More possibility.",
+      motif: "student",
+      palette: 2,
+    },
     languages: "Andriod java",
     url: "https://github.com/suhail-kk/connectemea",
     description:
@@ -49,6 +106,13 @@ export const Projects = [
   },
   {
     title: "STUDY ABROAD CRM",
+    cover: {
+      lines: ["GO", "FURTHER."],
+      label: "The study abroad CRM",
+      caption: "New places. Endless possibilities.",
+      motif: "globe",
+      palette: 3,
+    },
     languages: "Next.js, Styled-components",
     url: "Stay connected...",
     description:
@@ -57,6 +121,13 @@ export const Projects = [
   },
   {
     title: "CREATIVE PROJECT MANAGEMENT CRM",
+    cover: {
+      lines: ["GOOD IDEAS.", "GREAT WORK."],
+      label: "The creative project CRM",
+      caption: "From first spark to final delivery.",
+      motif: "creative",
+      palette: 1,
+    },
     languages: "Next.js, Tailwind CSS",
     url: "",
     description:
@@ -65,6 +136,13 @@ export const Projects = [
   },
   {
     title: "Affiliate marketing",
+    cover: {
+      lines: ["SPREAD", "THE WORD."],
+      label: "The affiliate marketing platform",
+      caption: "More reach. Real connections.",
+      motif: "megaphone",
+      palette: 0,
+    },
     languages: "Next.js, Tailwind",
     url: "",
     description:
@@ -73,6 +151,13 @@ export const Projects = [
   },
   {
     title: "CAREER MANAGEMENT SYSTEM",
+    cover: {
+      lines: ["FIND YOUR", "PEOPLE."],
+      label: "The recruitment platform",
+      caption: "Great teams start with a hello.",
+      motif: "career",
+      palette: 2,
+    },
     languages: "Next.js, Tailwind CSS",
     url: "",
     description:
@@ -81,6 +166,13 @@ export const Projects = [
   },
   {
     title: "COMMUNITY MANAGEMENT REGISTRATION SYSTEM",
+    cover: {
+      lines: ["BETTER", "TOGETHER."],
+      label: "The community platform",
+      caption: "Belonging starts here.",
+      motif: "community",
+      palette: 3,
+    },
     languages: "Next.js, Tailwind CSS",
     url: "",
     description:

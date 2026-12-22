@@ -1,43 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
+    <meta name="theme-color" content="#f5eddc" />
+    <title>
+      Suhail KK | Software Engineer 2 at Bayer & Full-Stack Developer
+    </title>
     <meta
       name="description"
-      content="PORTFOLIO website"
+      content="Suhail KK, Software Engineer 2 at Bayer in India. Explore full-stack web and mobile projects, AI interests, professional experience and photography."
     />
-    <!-- <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" /> -->
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
+    <meta name="author" content="Suhail KK" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://suhailkk.web.app/" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="alternate icon"
+      href="%PUBLIC_URL%/favicon.png"
+      type="image/png"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>SUHAIL KK</title>
+    <link
+      rel="preload"
+      href="%PUBLIC_URL%/assets/fonts/site/barlow-condensed-normal-900.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="%PUBLIC_URL%/assets/images/optimized/portrait-960.webp"
+      as="image"
+      type="image/webp"
+      imagesrcset="%PUBLIC_URL%/assets/images/optimized/portrait-480.webp 480w, %PUBLIC_URL%/assets/images/optimized/portrait-960.webp 960w"
+      imagesizes="(max-width: 760px) 62vw, 40vw"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="%PUBLIC_URL%/assets/fonts/site/fonts.css" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Suhail KK" />
+    <meta
+      property="og:title"
+      content="Suhail KK — Software Engineer & Creative Thinker"
+    />
+    <meta
+      property="og:description"
+      content="Software Engineer 2 at Bayer. Full-stack projects, AI-powered ideas, and a different kind of focus through photography."
+    />
+    <meta property="og:url" content="https://suhailkk.web.app/" />
+    <meta
+      property="og:image"
+      content="https://suhailkk.web.app/social-preview.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Suhail KK's portfolio, featuring bold typography and a portrait in warm cream, orange and yellow."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Suhail KK — Software Engineer & Creative Thinker"
+    />
+    <meta
+      name="twitter:description"
+      content="Software Engineer 2 at Bayer. Explore my development work, AI interests and photography."
+    />
+    <meta
+      name="twitter:image"
+      content="https://suhailkk.web.app/social-preview.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Suhail KK's software engineering portfolio and portrait."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://suhailkk.web.app/#website",
+            "url": "https://suhailkk.web.app/",
+            "name": "Suhail KK — Software Engineer & Photographer",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://suhailkk.web.app/#profile",
+            "url": "https://suhailkk.web.app/",
+            "name": "Suhail KK's Portfolio",
+            "isPartOf": { "@id": "https://suhailkk.web.app/#website" },
+            "mainEntity": { "@id": "https://suhailkk.web.app/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://suhailkk.web.app/#person",
+            "name": "Suhail KK",
+            "url": "https://suhailkk.web.app/",
+            "image": "https://suhailkk.web.app/assets/images/optimized/portrait-960.webp",
+            "jobTitle": "Software Engineer 2",
+            "worksFor": { "@type": "Organization", "name": "Bayer" },
+            "address": { "@type": "PostalAddress", "addressCountry": "IN" },
+            "knowsAbout": [
+              "Full-stack development",
+              "React",
+              "Next.js",
+              "Node.js",
+              "Web applications",
+              "Mobile applications",
+              "Artificial intelligence",
+              "Photography"
+            ],
+            "sameAs": [
+              "https://github.com/suhail-kk",
+              "https://www.linkedin.com/in/suhail-kk-8451b420a",
+              "https://instagram.com/_suhail_kk__"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    <noscript
+      >The portfolio is readable without JavaScript. Enable JavaScript for the
+      interactive gallery, project controls and contact form.</noscript
+    >
   </body>
 </html>

@@ -18,7 +18,7 @@ export default function About() {
         <div className="w-full sm:w-[40%]">
           <img
             className="w-full h-[400px] sm:h-[550px] object-cover object-center"
-            src="./assets/images/me/me.jpeg"
+            src="./assets/images/me/me.png"
           />
         </div>
         <div className="w-full sm:w-[50%]">

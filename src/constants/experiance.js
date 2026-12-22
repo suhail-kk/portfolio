@@ -1,5 +1,17 @@
 export const Experiance = [
   {
+    period: "December 1, 2025 - Present",
+    title: "SOFTWARE ENGINEER 2",
+    place: "BAYER",
+    description: "",
+  },
+  {
+    period: "April 2, 2025 - November 30, 2025",
+    title: "LEAD ENGINEER",
+    place: "HCLTECH",
+    description: "",
+  },
+  {
     period: "09/2022 - and counting.",
     title: "FULLSTACK DEVELOPER - ",
     place: "ANJ AMERICA",
